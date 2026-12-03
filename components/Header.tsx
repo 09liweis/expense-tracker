@@ -167,7 +167,7 @@ export default function Header({
           {/* Hamburger menu button (only visible on mobile and when menu is closed) */}
           <button
             type="button"
-            className="md:hidden inline-flex items-center justify-center p-2 rounded-lg bg-white/90 border border-gray-200 shadow-sm text-gray-700 hover:bg-blue-50 transition-all"
+            className="md:hidden inline-flex items-center cursor-pointer justify-center p-2 rounded-lg bg-white/90 border border-gray-200 shadow-sm text-gray-700 hover:bg-blue-50 transition-all"
             onClick={() => setMenuOpen(true)}
             aria-label="Open menu"
           >
@@ -198,7 +198,7 @@ export default function Header({
             <button
               type="button"
               onClick={() => setMenuOpen(false)}
-              className="absolute top-0 right-0 p-4 z-10 p-2 rounded-lg bg-gray-100 text-gray-600 hover:bg-gray-200 transition-colors"
+              className="absolute cursor-pointer top-0 right-0 p-4 z-10 p-2 rounded-lg bg-gray-100 text-gray-600 hover:bg-gray-200 transition-colors"
               aria-label="Close menu"
             >
               <Icon name="xmark" classNames="text-2xl" />
