@@ -6,19 +6,6 @@ export interface UserType {
   roles?: Array<string>;
 }
 
-export interface BlogType {
-  // _id?: string;
-  // title?: string;
-  // url?: string;
-  // excerpt?: string;
-  // className?: string;
-  // created_at?: string;
-  // content?: string;
-  // projectName?: string;
-  // projectUrl?: string;
-  [key: string]: string;
-}
-
 export const emptyUser: UserType = { _id: '', nm: '', eml: '', lts: '' };
 
 export interface LoginFormProps {
